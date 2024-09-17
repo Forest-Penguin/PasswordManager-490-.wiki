@@ -1,4 +1,4 @@
-Project Description
+
 This project involves developing a local password manager application that will securely generate, store, and manage passwords. The application will provide an additional layer of security by allowing users to lock the app behind a password stored on a regular USB drive. This ensures that the app can only be unlocked when the correct USB is inserted into the system.
 
 Technologies
