@@ -1,4 +1,0 @@
-### **Team ABO**
-
-**Team Members:**
-``
